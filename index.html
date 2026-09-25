@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LE DS | Portfolio - Data Science &amp; Web</title>
+<meta name="description" content="Portfolio de LE DS, étudiant en informatique spécialisé en Data Science et développement Web.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER / NAVIGATION ===== -->
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#accueil" class="logo">NIAVA <span>HERMON</span></a>
+
+    <nav class="nav-desktop" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+        <li><a href="#apropos" class="nav-link">À propos</a></li>
+        <li><a href="#competences" class="nav-link">Compétences</a></li>
+        <li><a href="#projets" class="nav-link">Projets</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="#" class="btn btn-outline btn-cv" id="cvBtn">Télécharger CV</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="nav-mobile" id="mobileNav" aria-label="Navigation mobile">
+    <ul>
+      <li><a href="#accueil" class="nav-link">Accueil</a></li>
+      <li><a href="#apropos" class="nav-link">À propos</a></li>
+      <li><a href="#competences" class="nav-link">Compétences</a></li>
+      <li><a href="#projets" class="nav-link">Projets</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <li><a href="#" class="btn btn-primary btn-cv-mobile">Télécharger CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="accueil">
+  <div class="container hero-inner">
+    <div class="hero-text reveal">
+      <p class="hero-greeting">Bonjour, je suis</p>
+      <h1 class="hero-title">NIAVA <span>HERMON</span></h1>
+      <p class="hero-subtitle">Étudiant en informatique | Data Science &amp; Web</p>
+      <p class="hero-desc">J'aime transformer des données en idées et créer des solutions utiles avec la technologie.</p>
+
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-outline-light">Me contacter</a>
+      </div>
+
+      <div class="social-links">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+        </a>
+        <a href="mailto:hermon.niava01@email.com" aria-label="Email">
+          <svg viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 6.2L19.8 6H4.2Zm15.8 1.6-7.4 5.9a1 1 0 0 1-1.2 0L4 7.6V18h16V7.6Z"/></svg>
+        </a>
+        <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v13.6a2.9 2.9 0 1 1-2.9-2.9c.24 0 .47.02.7.07V9.5a6.1 6.1 0 1 0 5.4 6.06V8.3a8.6 8.6 0 0 0 4.8 1.46V6.55A5.4 5.4 0 0 1 16.6 2Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image reveal">
+      <img src="images/profil-hero.svg" alt="Photo de profil de LE DS">
+    </div>
+  </div>
+</section>
+
+<!-- ===== A PROPOS ===== -->
+<section class="section apropos" id="apropos">
+  <div class="container apropos-inner">
+    <div class="apropos-image reveal">
+      <img src="images/profil-about.svg" alt="Photo de LE DS">
+    </div>
+
+    <div class="apropos-content reveal">
+      <p class="eyebrow">À propos de moi</p>
+      <h2 class="section-title">À propos de moi</h2>
+      <p class="apropos-text">
+        Je suis un étudiant passionné par les données, l'intelligence artificielle et le développement web.
+        Mon objectif est de devenir un expert en data science et de contribuer à des projets innovants qui
+        ont un impact réel.
+      </p>
+
+      <div class="apropos-facts">
+        <div class="fact">
+          <span class="fact-icon">🎓</span>
+          <div>
+            <strong>Étudiant</strong>
+            <p>BTS 2 IDA</p>
+          </div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon">📍</span>
+          <div>
+            <strong>Lieu</strong>
+            <p>Bonoua, Côte d'Ivoire</p>
+          </div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon">🎯</span>
+          <div>
+            <strong>Objectif</strong>
+            <p>Devenir un professionnel de la data et de l'IA</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMPETENCES ===== -->
+<section class="section competences" id="competences">
+  <div class="container">
+    <p class="eyebrow">Compétences</p>
+    <h2 class="section-title">Mes compétences</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#eef2ff;color:#3776AB;">🐍</span>
+          <span class="skill-name">Python</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+        <span class="skill-level">Intermédiaire</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#fdf2e9;color:#150458;">🐼</span>
+          <span class="skill-name">Pandas</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+        <span class="skill-level">Intermédiaire</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#eef2ff;color:#00618A;">🗄️</span>
+          <span class="skill-name">SQL</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="35"></div></div>
+        <span class="skill-level">Débutant</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#fdece9;color:#E34F26;">🌐</span>
+          <span class="skill-name">HTML</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="95"></div></div>
+        <span class="skill-level">Maîtrisé</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#eaf3ff;color:#1572B6;">🎨</span>
+          <span class="skill-name">CSS</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+        <span class="skill-level">Maîtrisé</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#fff8e1;color:#f0db4f;">📜</span>
+          <span class="skill-name">JavaScript</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="55"></div></div>
+        <span class="skill-level">En cours</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#eef2ff;color:#F05033;">🔧</span>
+          <span class="skill-name">Git &amp; GitHub</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="40"></div></div>
+        <span class="skill-level">Débutant</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#fdecea;color:#FF4B4B;">👑</span>
+          <span class="skill-name">Streamlit</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="50"></div></div>
+        <span class="skill-level">En cours</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-head">
+          <span class="skill-icon" style="background:#e9f7ee;color:#217346;">📊</span>
+          <span class="skill-name">Excel</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-level="30"></div></div>
+        <span class="skill-level">Débutant</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJETS ===== -->
+<section class="section projets" id="projets">
+  <div class="container">
+    <div class="projets-head">
+      <div>
+        <p class="eyebrow eyebrow-light">Projets</p>
+        <h2 class="section-title section-title-light">Mes projets</h2>
+      </div>
+      <a href="#" class="link-all">Voir tous mes projets →</a>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">Tous</button>
+      <button class="filter-btn" data-filter="python">Python</button>
+      <button class="filter-btn" data-filter="data">Data</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <article class="project-card reveal" data-category="python data">
+        <div class="project-img"><img src="images/projet-csv.svg" alt="Application d'exploration de fichiers CSV"></div>
+        <div class="project-body">
+          <h3>Explorateur de Données CSV</h3>
+          <p>Application Streamlit pour explorer, nettoyer et analyser des fichiers CSV.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Pandas</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Voir le projet</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="python data">
+        <div class="project-img"><img src="images/projet-churn.svg" alt="Modèle de prédiction du churn client"></div>
+        <div class="project-body">
+          <h3>Prédiction du Churn</h3>
+          <p>Modèle de prédiction du churn client avec RandomForest et XGBoost.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">XGBoost</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Voir le projet</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="web">
+        <div class="project-img"><img src="images/projet-ecommerce.svg" alt="Site vitrine e-commerce responsive"></div>
+        <div class="project-body">
+          <h3>Site E-commerce (exemple)</h3>
+          <p>Site vitrine e-commerce responsive (HTML, CSS, JavaScript).</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm">Voir le projet</a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="no-results" id="noResults" hidden>Aucun projet dans cette catégorie pour le moment.</p>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact">
+  <div class="container contact-inner">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Contact</p>
+      <h2 class="section-title">Me contacter</h2>
+
+      <ul class="contact-list">
+        <li><span class="contact-icon">✉️</span> hermon.niava01@email.com</li>
+        <li><span class="contact-icon">📞</span> +225 07 02 63 45 96</li>
+        <li><span class="contact-icon">📍</span> Bonoua, Côte d'Ivoire</li>
+      </ul>
+
+      <p class="contact-note">N'hésite pas à me laisser un message ! 📩</p>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Nom">
+          <span class="error-msg" id="nomError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Email">
+          <span class="error-msg" id="emailError"></span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Message"></textarea>
+        <span class="error-msg" id="messageError"></span>
+      </div>
+      <button type="submit" class="btn btn-primary btn-send">Envoyer</button>
+      <p class="form-success" id="formSuccess" hidden>Merci ! Ton message a bien été enregistré. 🎉</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> LE DS — Fait avec ❤️ et beaucoup de café.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

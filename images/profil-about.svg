@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <rect width="600" height="700" fill="#111827"/>
+  <rect x="0" y="0" width="600" height="700" fill="#FF8C00" opacity="0.08"/>
+  <circle cx="300" cy="270" r="130" fill="#F5F5F5" opacity="0.9"/>
+  <path d="M300 270 m-130 0 a130 130 0 0 1 260 0 v380 h-260 z" fill="#F5F5F5" opacity="0.9"/>
+  <text x="300" y="285" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#111827" text-anchor="middle" opacity="0.35">DS</text>
+  <text x="300" y="660" font-family="Arial, sans-serif" font-size="18" fill="#6B7280" text-anchor="middle">Ta photo ici</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2233"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#bgGrad)"/>
+  <circle cx="560" cy="260" r="220" fill="#FF8C00" opacity="0.15"/>
+  <circle cx="400" cy="430" r="150" fill="#F5F5F5" opacity="0.9"/>
+  <path d="M400 430 m-150 0 a150 150 0 0 1 300 0 v420 h-300 z" fill="#F5F5F5" opacity="0.9"/>
+  <rect x="0" y="0" width="800" height="900" fill="#111827" opacity="0"/>
+  <text x="400" y="440" font-family="Arial, sans-serif" font-size="70" font-weight="bold" fill="#111827" text-anchor="middle" opacity="0.35">DS</text>
+  <text x="400" y="860" font-family="Arial, sans-serif" font-size="24" fill="#6B7280" text-anchor="middle">Remplace cette image par ta photo (images/profil-hero.svg ou .jpg)</text>
+</svg>

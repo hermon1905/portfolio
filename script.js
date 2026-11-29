@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Remplace "#" par le vrai lien vers ton CV (ex: "cv-le-ds.pdf")
       if (btn.getAttribute('href') === '#') {
         e.preventDefault();
-        alert("Ajoute ton fichier CV (PDF) dans le dossier du site, puis remplace le lien du bouton \"Télécharger CV\" dans index.html par son nom, par exemple : cv-le-ds.pdf");
+        alert("plus tard");
       }
     });
   });
